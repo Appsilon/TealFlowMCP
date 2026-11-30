@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- `scripts/check_kb_drift.py`: compares the modules in the knowledge base with the `tm_*` exports in the upstream `NAMESPACE` of `teal.modules.clinical` and `teal.modules.general` (no R needed) and exits non-zero with a readable diff
+- Offline consistency tests for the knowledge base JSON files (stored module counts, category counts and module lists must agree)
+
+### Fixed
+- Stored module counts in the knowledge base JSON files now match the modules listed in them (clinical 36, general 15)
+
 ## [0.2.0] - 2026-02-27
 
 ### Added

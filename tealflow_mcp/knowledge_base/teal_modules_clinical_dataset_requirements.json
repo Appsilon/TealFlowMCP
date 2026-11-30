@@ -1,7 +1,7 @@
 {
   "teal.modules.clinical_simple": {
     "description": "Simple overview of teal.modules.clinical modules showing module name, description and required datasets. Uses flexible BDS_DATASET notation for modules that work with multiple analysis datasets.",
-    "total_modules": 37,
+    "total_modules": 36,
     "dataset_types": {
       "ADSL": "Subject-Level Analysis Dataset - required by almost all modules for demographics/baseline",
       "BDS_DATASET": "Basic Data Structure Dataset - can be ADLB, ADVS, ADQS, ADEG, or any ADaM BDS dataset with appropriate variables (PARAMCD, AVAL, etc.)",
@@ -287,7 +287,7 @@
     "summary": {
       "module_categories": {
         "Graphics (tm_g_*)": 11,
-        "Tables (tm_t_*)": 24,
+        "Tables (tm_t_*)": 23,
         "Analysis (tm_a_*)": 2
       },
       "flexible_modules": {
@@ -312,7 +312,7 @@
         "ADLB_specific": ["tm_t_abnormality", "tm_t_abnormality_by_worst_grade", "tm_t_shift_by_arm", "tm_t_shift_by_arm_by_worst", "tm_t_shift_by_grade", "tm_t_pp_laboratory"]
       },
       "most_common_datasets": {
-        "ADSL": "Used in 37/37 modules (100%)",
+        "ADSL": "Used in 36/36 modules (100%)",
         "ADAE": "Used in 9 modules (24%)",
         "ADLB": "Used in 10 modules (27%), but 8 modules can use any BDS dataset",
         "ADTTE": "Used in 4 modules (11%)",

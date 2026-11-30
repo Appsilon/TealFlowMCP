@@ -1,7 +1,7 @@
 {
   "teal.modules.general_by_analysis_type": {
     "description": "General modules organized by type of analysis they support. Modules can appear in multiple analysis categories based on their functionality.",
-    "total_modules": 16,
+    "total_modules": 15,
     "analysis_types": {
       "data_exploration": {
         "description": "Interactive data exploration and discovery tools",

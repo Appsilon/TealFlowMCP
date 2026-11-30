@@ -13,7 +13,7 @@
         "transformators_decorators": "Standard teal framework parameters for data transformation and output decoration"
       }
     },
-    "total_modules": 16,
+    "total_modules": 15,
     "modules": {
       "tm_a_pca": {
         "description": "Principal Component Analysis",
@@ -1091,14 +1091,14 @@
       }
     },
     "summary_statistics": {
-      "total_modules": 16,
+      "total_modules": 15,
       "modules_by_type": {
-        "graphics": 7,
-        "data_utility": 3,
+        "graphics": 6,
+        "data_utility": 2,
         "analysis": 2,
         "data_quality": 2,
         "table": 1,
-        "utility": 1
+        "utility": 2
       },
       "parameter_analysis": {
         "most_common_required_params": {
