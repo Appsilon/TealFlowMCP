@@ -1329,10 +1329,10 @@
     },
     "notes": {
       "data_standards": "All modules are designed for ADaM (Analysis Data Model) standard datasets following CDISC guidelines",
-      "total_modules": "37 functional modules across multiple categories: Graphics (13), Tables (23), Analysis (2)",
+      "total_modules": "36 functional modules across multiple categories: Graphics (11), Tables (23), Analysis (2)",
       "extraction_methodology": "Information extracted directly from function signatures in official PDF documentation, distinguishing required parameters (no defaults) from optional parameters (with defaults)",
       "common_required_patterns": {
-        "universal_required": "label required by 100% of modules (37/37)",
+        "universal_required": "label required by 100% of modules (36/36)",
         "analysis_specific": "dataname required by 81% of modules (30/37), arm_var required by 70% (26/37)",
         "endpoint_specific": "paramcd required by 51% of modules (19/37) for filtering specific analysis endpoints",
         "patient_profile": "Patient profile modules (tm_g_pp_*, tm_t_pp_*) typically require only label, with other parameters having defaults"

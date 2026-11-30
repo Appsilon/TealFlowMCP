@@ -1,7 +1,7 @@
 {
   "teal.modules.clinical_by_analysis_type": {
     "description": "Clinical modules organized by type of analysis they support. Modules can appear in multiple analysis categories based on their functionality.",
-    "total_modules": 37,
+    "total_modules": 36,
     "analysis_types": {
       "safety_analysis": {
         "description": "Analysis of adverse events, safety endpoints, and patient safety profiles",
@@ -235,7 +235,7 @@
         "subgroup_analysis": 5,
         "regulatory_analysis": 9,
         "visualization_focused": 11,
-        "tabular_analysis": 22,
+        "tabular_analysis": 23,
         "advanced_statistical_modeling": 5
       }
     },
